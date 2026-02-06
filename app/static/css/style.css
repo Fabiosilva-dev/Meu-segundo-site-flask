@@ -1,0 +1,14 @@
+.profile-pic{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+
+.icon {
+    width:24px;
+    height:auto;
+    vertical-align:middle;
+    margin-right:8px;
+}

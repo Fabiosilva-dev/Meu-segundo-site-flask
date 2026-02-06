@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <link rel="icon" href="{{ url_for('static', filename='fotos/favicon.jpeg') }}" type="image/jpeg">
+
+    <title>Fabio Alves | About me & Contact</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <h1>My social media accounts</h1><br>
+
+    <h2>About me</h2><br>
+
+    <img src="{{ url_for('static', filename='fotos/foto,regata.jpg') }}"
+         alt="Profile photo"
+         class="profile-pic"><br>
+
+    <p>
+        My name is <strong>Fábio Alves da Silva</strong>.  
+        I am a technology student studying System Development.  
+        <br>
+        I work and study, and in my free time I take courses in Python programming and English.
+    </p>
+
+    <h2><strong>How to contact me</strong></h2>
+
+    <ul>
+        <li>
+            <img src="{{ url_for('static', filename='fotos/youtube.jpeg') }}" class="icon">
+            <a href="https://youtube.com/@kaygamesblox4607?si=fRXpf_8oY4T9U5QH" target="_blank">
+                /Fabio dev
+            </a>
+            - Subscribe to my YouTube channel
+        </li>
+
+        <li>
+            <img src="{{ url_for('static', filename='fotos/instagram.jpeg') }}" class="icon">
+            <a href="https://www.instagram.com/fabiojeo" target="_blank">
+                /@fabiojeo
+            </a>
+            - Follow me on Instagram
+        </li>
+
+        <li>
+            <img src="{{ url_for('static', filename='fotos/twitter.png') }}" class="icon">
+            <a href="https://x.com/FabioAlves99490" target="_blank">
+                /@FabioAlves99490
+            </a>
+            - Follow me on X (Twitter)
+        </li>
+
+        <li>
+            <img src="{{ url_for('static', filename='fotos/facebook.png') }}" class="icon">
+            <a href="https://www.facebook.com/share/1FRD9CW6hu/" target="_blank">
+                /Facebook.com
+            </a>
+            - Add me on Facebook
+        </li>
+    </ul>
+
+</body>
+</html>
